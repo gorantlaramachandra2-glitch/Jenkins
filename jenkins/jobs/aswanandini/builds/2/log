@@ -1,0 +1,22 @@
+Started by timer
+Running as SYSTEM
+Building in workspace /home/coder/project/workspace/jenkins/workspace/aswanandini
+The recommended git tool is: NONE
+No credentials specified
+ > git rev-parse --resolve-git-dir /home/coder/project/workspace/jenkins/workspace/aswanandini/.git # timeout=10
+Fetching changes from the remote Git repository
+ > git config remote.origin.url https://github.com/gorantlaramachandra2-glitch/Jenkins.git # timeout=10
+Fetching upstream changes from https://github.com/gorantlaramachandra2-glitch/Jenkins.git
+ > git --version # timeout=10
+ > git --version # 'git version 2.30.2'
+ > git fetch --tags --force --progress -- https://github.com/gorantlaramachandra2-glitch/Jenkins.git +refs/heads/*:refs/remotes/origin/* # timeout=10
+ > git rev-parse refs/remotes/origin/main^{commit} # timeout=10
+Checking out Revision b3456c9c3f64104e5446545feed437f719d55c68 (refs/remotes/origin/main)
+ > git config core.sparsecheckout # timeout=10
+ > git checkout -f b3456c9c3f64104e5446545feed437f719d55c68 # timeout=10
+Commit message: "this is my first commit"
+ > git rev-list --no-walk b3456c9c3f64104e5446545feed437f719d55c68 # timeout=10
+[aswanandini] $ /bin/sh -xe /tmp/jenkins6270181841642609235.sh
++ python3 project/jenkins.py
+I am Aswanandini Gorantla
+Finished: SUCCESS
